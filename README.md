@@ -1,4 +1,6 @@
 # CloudPilot
+https://github.com/user-attachments/assets/2d2abafd-f78c-489a-8165-32a6c529c76f
+
 
 
 **Your co-pilot for multi-cloud infrastructure.**
